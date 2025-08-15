@@ -1,6 +1,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
-import "../styles/reset.css"
+import "../styles/reset.css";
 import "../styles/globals.css";
+
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -14,12 +15,12 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: "Pharma-X",
-  description: "Aplicativop de busca e comparação de preço de medicamentos",
+  description: "Sistema de Busca e Comparação de Preços de Medicamentos",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="pt-br">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
         {children}
       </body>
